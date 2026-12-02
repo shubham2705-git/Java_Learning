@@ -3,6 +3,9 @@ package SinglyLinkedList;
 public class AddNumbersOfTwoLL {
     public static void main(String[] args) {
         System.out.println("Add two reversed linkedlist and return the sum in reverse");
+        System.out.println("2->4->3");
+        System.out.println("5->6->4");
+        System.out.println("Ans =>"+"7->0->8");
         /**
          * Definition for singly-linked list.
          * public class ListNode {
