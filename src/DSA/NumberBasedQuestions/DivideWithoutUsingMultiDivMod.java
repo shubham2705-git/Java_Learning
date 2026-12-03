@@ -33,7 +33,7 @@ public class DivideWithoutUsingMultiDivMod {
         return (int)ans;
     }
     public static void main(String[] args) {
-        int dividend = 10;
+        int dividend = -10;
         int divisor = 3;
         System.out.println(divide(dividend,divisor));
     }
