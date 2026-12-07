@@ -16,7 +16,6 @@ public class TrappingRainWater {
                 } else {
                     water += leftMax - height[left];
                 }
-
                 left++;
             }
             else {
@@ -28,7 +27,6 @@ public class TrappingRainWater {
                 right--;
             }
         }
-
         return water;
     }
     public static void main(String[] args) {
