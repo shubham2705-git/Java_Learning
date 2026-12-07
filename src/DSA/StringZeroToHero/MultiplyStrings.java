@@ -15,7 +15,7 @@ public class MultiplyStrings {
                     int mul = d1 * d2;
                     int sum = mul + res[i + j + 1];
                     res[i + j + 1] = sum % 10;
-                    res[i + j] += sum / 10;
+                    res[i + j] = res[i + j] + sum / 10;
                 }
             }
             StringBuilder sb = new StringBuilder();
