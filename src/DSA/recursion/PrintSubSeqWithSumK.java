@@ -10,7 +10,7 @@ public class PrintSubSeqWithSumK {
             sum = 0;
         }
         if(index == arr.length) {
-            return;
+             return;
         }
         list.add(arr[index]);
         sum += arr[index];
