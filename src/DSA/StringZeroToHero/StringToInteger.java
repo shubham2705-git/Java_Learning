@@ -7,6 +7,7 @@ public class StringToInteger {
         int sign = 1;
         int i = 0;
         int n = s.length();
+
         if(s.charAt(i)=='-' || s.charAt(i) =='+'){
             sign = (s.charAt(i)=='-')?-1:1;
             i++;
