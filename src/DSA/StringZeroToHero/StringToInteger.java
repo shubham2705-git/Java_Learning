@@ -11,6 +11,7 @@ public class StringToInteger {
         if(s.charAt(i)=='-' || s.charAt(i) =='+'){
             sign = (s.charAt(i)=='-')?-1:1;
             i++;
+
         }
         long num = 0 ;
         while(i<n && Character.isDigit(s.charAt(i))){
